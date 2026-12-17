@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Allowed or denied? IAM policy evaluation, gate by gate</title>
+  <meta name="description" content="Compose a request to Amazon S3 and watch it cross the gates: identity policy, bucket policy, explicit Deny, and at the expert level SCP, RCP, permissions boundary, session policy and a second account. Offline teaching animation, no AWS call.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛂</text></svg>">
+  <link rel="stylesheet" href="assets/styles.css">
+  <script>
+    // Apply the theme before first paint, so night mode doesn't flash white.
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('iam-eval.theme'); } catch (e) {}
+      var m = /[?&#]theme=(dark|light)/.exec(location.search + location.hash);
+      if (m) t = m[1];
+      if (!t) { try { t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'; } catch (e) { t = 'light'; } }
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+</head>
+<body>
+  <div id="app"></div>
+  <noscript>This page needs JavaScript.</noscript>
+  <script src="assets/world.js"></script>
+  <script src="assets/engine.js"></script>
+  <script src="assets/scenes.js"></script>
+  <script src="assets/i18n.js"></script>
+  <script src="assets/render.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
